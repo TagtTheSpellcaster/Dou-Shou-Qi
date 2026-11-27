@@ -15,6 +15,8 @@ Il progetto è realizzato in un singolo file HTML. Non richiede
 installazione, server, account o servizi esterni: è sufficiente aprire
 `index.html` con un browser moderno.
 
+[Puoi giocarci qui](https://tagtthespellcaster.github.io/Dou-Shou-Qi/)
+
 ## Caratteristiche
 
 -   **Due modalità di gioco**
